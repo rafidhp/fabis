@@ -13,7 +13,6 @@ const globalForDb = globalThis as unknown as {
 };
 
 export const client =
-  // eslint-disable-next-line
   globalForDb.client ?? createClient({ url: env.DATABASE_URL, authToken: env.TURSO_AUTH_TOKEN });
 if (env.NODE_ENV !== "production") globalForDb.client = client;
 

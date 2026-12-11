@@ -1,13 +1,9 @@
 import { asc, desc } from "drizzle-orm";
 import { createTRPCRouter, publicProcedure } from "@/server/api/trpc";
 import {
-  facilitySettings,
-  heroSection,
   news,
-  registrationSettings,
   registrationSteps,
   schoolFacilities,
-  contactSettings
 } from "@/server/db/schema";
 
 export const landingRouter = createTRPCRouter({

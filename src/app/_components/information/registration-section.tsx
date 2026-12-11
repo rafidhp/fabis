@@ -85,7 +85,7 @@ function formatDateRange(startDate?: string, endDate?: string) {
     : `Selesai ${formatFull(end)}`;
 }
 
-export default function siliRegistrationSection({
+export default function SiliRegistrationSection({
   initialData,
 }: {
   initialData: RegistrationData;
@@ -626,10 +626,10 @@ export default function siliRegistrationSection({
                       0{idx + 1}
                     </div>
                     <div className="min-w-0 space-y-1">
-                      <p className="font-bricolage text-xs font-semibold break-words text-slate-900 [overflow-wrap:anywhere]">
+                      <p className="font-bricolage text-xs font-semibold text-slate-900 wrap-anywhere">
                         {step.title || `Tahap ${idx + 1}`}
                       </p>
-                      <p className="text-text line-clamp-3 text-[11px] leading-snug break-words [overflow-wrap:anywhere]">
+                      <p className="text-text line-clamp-3 text-[11px] leading-snug wrap-anywhere">
                         {step.description || "Deskripsi tahapan pendaftaran..."}
                       </p>
                     </div>

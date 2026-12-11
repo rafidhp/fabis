@@ -104,7 +104,7 @@ export default function PpdbSection({
                 <p className="text-text text-md">{item.description}</p>
               </div>
 
-              {(item.startDate || item.endDate) && (
+              {(item.startDate ?? item.endDate) && (
                 <span className="text-black/60 text-sm">
                   {formatDate(item.startDate)} - {formatDate(item.endDate)}
                 </span>
